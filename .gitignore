@@ -1,0 +1,17 @@
+# pyRevit cache
+__pycache__/
+*.pyc
+*.pyo
+.pyrevit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Revit backups
+*.0001.rvt
+*.0002.rvt

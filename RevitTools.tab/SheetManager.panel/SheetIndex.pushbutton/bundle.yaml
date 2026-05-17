@@ -1,0 +1,8 @@
+name: Sheet Index
+tooltip: |
+  Exports a full sheet index to CSV — sheet number, name, revision,
+  revision date, designed by, checked by, approved by, and issue date.
+  Saved next to the Revit model (or Desktop if the model is not saved).
+author: Jaspar Schultz
+min_revit_ver: 2020
+max_revit_ver: 2026

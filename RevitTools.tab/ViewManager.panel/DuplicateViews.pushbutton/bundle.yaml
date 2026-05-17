@@ -1,0 +1,7 @@
+name: Duplicate Views
+tooltip: |
+  Batch duplicate selected views with a custom name suffix.
+  Choose between Duplicate, Duplicate with Detailing, or Duplicate as Dependent.
+author: Jaspar Schultz
+min_revit_ver: 2020
+max_revit_ver: 2026

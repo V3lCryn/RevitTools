@@ -1,0 +1,8 @@
+name: Batch PDF Export
+tooltip: |
+  Select sheets from a list and export them all to PDF in one shot.
+  Uses the native Revit PDF export API (Revit 2022+).
+  Falls back with guidance for earlier versions.
+author: Jaspar Schultz
+min_revit_ver: 2020
+max_revit_ver: 2026

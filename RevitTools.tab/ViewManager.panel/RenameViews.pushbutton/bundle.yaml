@@ -1,0 +1,7 @@
+name: Rename Views
+tooltip: |
+  Batch rename views using find/replace, prefix, and/or suffix rules.
+  Select any combination of views, preview the result, then apply.
+author: Jaspar Schultz
+min_revit_ver: 2020
+max_revit_ver: 2026

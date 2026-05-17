@@ -1,0 +1,12 @@
+name: Sheet Builder
+tooltip: |
+  Automates the full floor plan sheet setup workflow.
+  
+  Creates scope boxes, floor plan views (one per level per grid label),
+  sheets, and places each view on its sheet — all in one transaction.
+  
+  Typical use: setting up A/B/C grid sheets across multiple levels
+  for a site model.
+author: Jaspar Schultz
+min_revit_ver: 2020
+max_revit_ver: 2026

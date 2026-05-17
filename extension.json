@@ -1,0 +1,8 @@
+{
+  "type": "extension",
+  "name": "RevitTools",
+  "description": "BIM productivity tools for Revit — sheet automation, view management, and export utilities.",
+  "author": "Jaspar Schultz",
+  "url": "https://github.com/jasparschultz/RevitTools",
+  "version": "1.0.0"
+}
